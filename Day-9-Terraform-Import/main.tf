@@ -1,0 +1,3 @@
+resource "aws-instanceS" "name" {
+  
+}
